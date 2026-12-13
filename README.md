@@ -5,7 +5,7 @@
 Lin Zhong、Lingzhi Wang、Xu Yang、Qing Liao  
 第 48 届 ACM SIGIR 国际会议，2025 年 7 月 13–18 日，意大利帕多瓦，1768–1778 页。
 
-[ACM 论文原文](https://doi.org/10.1145/3726302.3729930) · [作者代码](https://github.com/Chips98/CoMaPOI) · [课堂讲稿](./课堂讲稿.md)
+[ACM 论文原文](https://doi.org/10.1145/3726302.3729930) · [作者代码](https://github.com/Chips98/CoMaPOI)
 
 ## 研究问题
 
@@ -13,11 +13,9 @@ Lin Zhong、Lingzhi Wang、Xu Yang、Qing Liao
 
 ## 论文主图
 
-### 中文讲解版
+[下载打印版 PDF](./论文主图.pdf)
 
-[下载打印版 PDF](./论文主图_中文讲解版.pdf)
-
-![CoMaPOI 三个智能体的协作流程](./论文主图_中文讲解版.png)
+![CoMaPOI 三个智能体的协作流程](./论文主图.png)
 
 [查看原文 Figure 1（PDF 第 4 页，印刷页 1771）](https://dl.acm.org/doi/pdf/10.1145/3726302.3729930#page=4)
 
@@ -38,10 +36,3 @@ Lin Zhong、Lingzhi Wang、Xu Yang、Qing Liao
 ## 如何解读实验
 
 论文在 NYC、TKY 和 CA 上比较预测排序。在纽约数据集上，真实下一站出现在初始候选集中的比例为 43.52%，长短期候选合并后为 67.51%，提高 23.99 个百分点。这个数字衡量候选覆盖情况。最终排序还要看 HR、NDCG 和 MRR 等指标。
-
-## 文件用途
-
-- [课堂讲稿](./课堂讲稿.md) 按约六分半钟编排，配合原文 Figure 1 使用。
-- [中文讲解图](./论文主图_中文讲解版.png) 概括推理流程，另列训练时的 RRF。
-
-论文全文与原始插图请通过上方 ACM 链接查阅。
